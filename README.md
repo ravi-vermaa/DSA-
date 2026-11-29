@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/ravi-vermaa/DSA-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/ravi-vermaa/DSA-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ravi-vermaa/DSA-/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/ravi-vermaa/DSA-/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/ravi-vermaa/DSA-/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/ravi-vermaa/DSA-/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/ravi-vermaa/DSA-/tree/master/0224-basic-calculator) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/ravi-vermaa/DSA-/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ravi-vermaa/DSA-/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/ravi-vermaa/DSA-/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/ravi-vermaa/DSA-/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/ravi-vermaa/DSA-/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ravi-vermaa/DSA-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/ravi-vermaa/DSA-/tree/master/0198-house-robber) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ravi-vermaa/DSA-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/ravi-vermaa/DSA-/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ravi-vermaa/DSA-/tree/master/0102-binary-tree-level-order-traversal) |
@@ -419,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ravi-vermaa/DSA-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/ravi-vermaa/DSA-/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ravi-vermaa/DSA-/tree/master/0102-binary-tree-level-order-traversal) |
@@ -469,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ravi-vermaa/DSA-/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/ravi-vermaa/DSA-/tree/master/0897-increasing-order-search-tree) |
 ## Divide and Conquer

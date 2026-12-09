@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ravi-vermaa/DSA-/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/ravi-vermaa/DSA-/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/ravi-vermaa/DSA-/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/ravi-vermaa/DSA-/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/ravi-vermaa/DSA-/tree/master/0389-find-the-difference) |
 ## Pigeonhole Principle
 |  |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/ravi-vermaa/DSA-/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ravi-vermaa/DSA-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/ravi-vermaa/DSA-/tree/master/0198-house-robber) |
+| [0338-counting-bits](https://github.com/ravi-vermaa/DSA-/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/ravi-vermaa/DSA-/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/ravi-vermaa/DSA-/tree/master/0396-rotate-function) |
 | [0647-palindromic-substrings](https://github.com/ravi-vermaa/DSA-/tree/master/0647-palindromic-substrings) |

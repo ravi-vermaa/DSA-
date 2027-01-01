@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ravi-vermaa/DSA-/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/ravi-vermaa/DSA-/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ravi-vermaa/DSA-/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ravi-vermaa/DSA-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/ravi-vermaa/DSA-/tree/master/0367-valid-perfect-square) |
@@ -556,4 +557,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/ravi-vermaa/DSA-/tree/master/0705-design-hashset) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ravi-vermaa/DSA-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
